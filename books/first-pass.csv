@@ -1,0 +1,12 @@
+plate,pdf_page,grid,rows,cols,status,reference,original_record
+49,4,patterns/books/vinciolo1591-plate49.txt,57,58,draft; binary sampling,https://archive.org/details/CEPRVinciolo1591/page/n3/mode/1up,https://catalog.folger.edu/record/395817
+50,4,patterns/books/vinciolo1591-plate50.txt,55,54,draft; binary sampling,https://archive.org/details/CEPRVinciolo1591/page/n3/mode/1up,https://catalog.folger.edu/record/395817
+52,5,patterns/books/vinciolo1591-plate52.txt,55,55,draft; binary sampling,https://archive.org/details/CEPRVinciolo1591/page/n4/mode/1up,https://catalog.folger.edu/record/395817
+53,6,patterns/books/vinciolo1591-plate53.txt,45,45,draft; binary sampling,https://archive.org/details/CEPRVinciolo1591/page/n5/mode/1up,https://catalog.folger.edu/record/395817
+54,7,patterns/books/vinciolo1591-plate54.txt,58,103,draft; binary sampling,https://archive.org/details/CEPRVinciolo1591/page/n6/mode/1up,https://catalog.folger.edu/record/395817
+55,7,patterns/books/vinciolo1591-plate55.txt,43,60,draft; mixed grid and lace elements,https://archive.org/details/CEPRVinciolo1591/page/n6/mode/1up,https://catalog.folger.edu/record/395817
+51,5,patterns/books/vol4-pdf005_g1.txt,45,45,draft; packed grid reader,https://archive.org/details/CEPRVinciolo1591/page/n4/mode/1up,https://catalog.folger.edu/record/395817
+56,8,,,,mixed stitches or lace; separate transcription required,https://archive.org/details/CEPRVinciolo1591/page/n7/mode/1up,https://catalog.folger.edu/record/395817
+57,9,,,,mixed stitches or lace; separate transcription required,https://archive.org/details/CEPRVinciolo1591/page/n8/mode/1up,https://catalog.folger.edu/record/395817
+58,10,,,,mixed stitches or lace; separate transcription required,https://archive.org/details/CEPRVinciolo1591/page/n9/mode/1up,https://catalog.folger.edu/record/395817
+59,11,,,,mixed stitches or lace; separate transcription required,https://archive.org/details/CEPRVinciolo1591/page/n10/mode/1up,https://catalog.folger.edu/record/395817

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-vinciolo1591",
+  "source_url": "https://catalog.folger.edu/record/395817",
+  "object": {
+    "title": "Vinciolo 1591 · New and singular patternes"
+  },
+  "overview": {
+    "catalogue_note": "London edition printed by J. Wolfe and Edward White. The Folger record describes the Harvard witness reproduced in EEBO, with signature H lacking. The grids in this dataset are derived from the 2015 CEPR recharting and have yet to be compared cell by cell with the Harvard original."
+  },
+  "references": [
+    {
+      "title": "Harvard witness record",
+      "source_type": "Original edition catalogue",
+      "year": 1591,
+      "url": "https://catalog.folger.edu/record/395817",
+      "scope": "The scan is available through EEBO"
+    }
+  ],
+  "dataset_catalogue": {
+    "code": "vinciolo1591",
+    "title": "Vinciolo 1591 · New and singular patternes",
+    "author": "Federico de Vinciolo",
+    "place": "London",
+    "year": "1591",
+    "holder": "Harvard University Library",
+    "accession": "EEBO 2212:2",
+    "rights": "CEPR-derived chart grids · CC BY-NC-SA 3.0",
+    "status": "First pass · 7 draft grids",
+    "record_url": "https://catalog.folger.edu/record/395817"
+  },
+  "gallery_source": {
+    "source_type": "Chart reconstruction",
+    "title": "CEPR Vinciolo 1591",
+    "year": 2015,
+    "url": "https://archive.org/details/CEPRVinciolo1591"
+  }
+}
